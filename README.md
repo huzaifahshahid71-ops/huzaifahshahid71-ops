@@ -1,134 +1,163 @@
 <!--
-  HUZAIFAH / PROFILE README
-  A small command center for the things I build.
+  HUZAIFAH — developer field notes
+  The work comes first. The experiments speak for themselves.
 -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:070B16,45:101B35,100:00D4FF&text=HUZAIFAH&fontColor=FFFFFF&fontSize=58&fontAlignY=38&desc=Independent%20developer%20%E2%80%A2%20iOS%20porting%20%E2%80%A2%20tools%20%E2%80%A2%20experiments&descAlignY=59&descSize=14&animation=fadeIn" width="100%" alt="Huzaifah profile banner" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:080B14,50:111C31,100:173B52&text=HUZAIFAH&fontColor=F2F7FC&fontSize=64&fontAlignY=44&desc=INDEPENDENT%20DEVELOPER%20%2F%20IOS%20PORTING%20%2F%20SYSTEMS%20EXPERIMENTS&descAlignY=72&descSize=12&animation=fadeIn" width="100%" alt="Huzaifah — independent developer" />
 
-### Building things that shouldn't run on iOS.
+<br/>
 
-I build tools, explore unconventional ports, and work on making demanding software run in places it was never designed to run.
+**I make software run where it was never meant to.**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-huzaifahshahid.vercel.app-0B1220?style=for-the-badge&logo=vercel&logoColor=white)](https://huzaifahshahid.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-@huzaifahshahid71--ops-0B1220?style=for-the-badge&logo=github&logoColor=white)](https://github.com/huzaifahshahid71-ops)
+I build iOS tooling, investigate unconventional game ports, and turn difficult platform problems into things people can actually use.
+
+[Portfolio](https://huzaifahshahid.vercel.app) &nbsp;·&nbsp; [Projects](#selected-work) &nbsp;·&nbsp; [Research log](#research--experiments)
 
 </div>
 
 ---
 
-## SYSTEM / PROFILE
+## 01 / THE DEVELOPER
 
-```yaml
-name: Huzaifah
-role: Independent developer
-focus:
-  - Native iOS ports and compatibility research
-  - Developer tooling and build automation
-  - Emulation, runtime experiments, and game technology
-  - Open-source utilities
-currently:
-  - Building Strata
-  - Developing the Hollow Games Builder
-  - Researching and testing ambitious iOS ports
-motto: "If it can be made to run, let's find out how."
+I'm Huzaifah — an independent developer working at the intersection of **iOS, game technology, compatibility research, and developer tooling**.
+
+Most of my work starts with a question that probably shouldn't be practical:
+
+> What would it take to make this work on a platform it was never built for?
+
+That question has led me into app runtimes, JIT workflows, build automation, game-engine investigations, and a growing collection of iOS porting projects.
+
+```text
+FOCUS       iOS · game porting · developer infrastructure
+APPROACH    reverse-engineer → prototype → build → test → document
+INTERESTS   runtimes · compatibility · graphics · automation
+PHILOSOPHY  Make the impossible measurable. Then make it work.
 ```
 
-## FEATURED PROJECTS
+## 02 / SELECTED WORK
+
+The projects that best represent what I build.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### [Strata](https://github.com/huzaifahshahid71-ops/Strata)
+### [STRATA](https://github.com/huzaifahshahid71-ops/Strata)
 
-An iOS application ecosystem focused on launching, managing, and extending the possibilities of sideloaded apps.
+**An iOS app ecosystem.**
 
-**Focus:** app management · JIT workflows · interfaces · tooling
+A launcher and tooling environment for sideloaded apps, with multiple interfaces, JIT workflows, controller support, and experiments that push beyond the usual iOS app experience.
+
+<sub>APP ECOSYSTEM · JIT · SIDeloading · TOOLING</sub>
 
 </td>
 <td width="50%" valign="top">
 
-### [Hollow Games Builder](https://github.com/huzaifahshahid71-ops/hollow-games-ios-builder)
+### [HOLLOW GAMES BUILDER](https://github.com/huzaifahshahid71-ops/hollow-games-ios-builder)
 
-A toolkit and workflow for bringing games to iOS, with an emphasis on repeatable builds and platform adaptation.
+**A toolkit for bringing games to iOS.**
 
-**Focus:** game ports · build pipelines · asset workflows
+A build and porting workflow focused on adapting desktop and other-platform game projects for Apple's mobile ecosystem.
+
+<sub>PORTING PIPELINES · BUILD SYSTEMS · GAME ENGINES</sub>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### [Bad Man Will Cry 5](https://github.com/huzaifahshahid71-ops/Bad-Man-Will-Cry-5)
+### [BAD MAN WILL CRY 5](https://github.com/huzaifahshahid71-ops/Bad-Man-Will-Cry-5)
 
-An experimental iOS porting project exploring what it takes to bring a demanding desktop game to mobile.
+**A demanding game. A very different target platform.**
 
-**Focus:** compatibility · investigation · performance
+An experimental porting project exploring compatibility, translation layers, performance, and the engineering required to make a complex game work on iOS.
+
+<sub>COMPATIBILITY · PERFORMANCE · EXPERIMENTAL PORT</sub>
 
 </td>
 <td width="50%" valign="top">
 
-### [VPort](https://github.com/huzaifahshahid71-ops/vport)
+### [SCHEDULE I — iOS](https://github.com/huzaifahshahid71-ops/schedule-1-iOS)
 
-An experimental project in the wider game-porting and tooling space.
+**Investigating another platform boundary.**
 
-**Focus:** porting workflows · experimentation
+A project exploring the technical path from a Windows game to an iOS build, separate from conventional emulation-first approaches.
+
+<sub>WINDOWS → IOS · GAME PORTING · RESEARCH</sub>
 
 </td>
 </tr>
 </table>
 
-## RESEARCH LAB
+## 03 / RESEARCH & EXPERIMENTS
 
-A selection of ongoing and experimental work. Some repositories are works in progress; availability and project status can change.
+Not everything here is a finished product. Some repositories are active builds, some are investigations, and others are technical notes. That's part of the process.
 
-| Project | Area |
-|---|---|
-| [GTA V iOS Port](https://github.com/huzaifahshahid71-ops/gta5-ios-port) | Game porting research |
-| [Cyberpunk Experimental Port](https://github.com/huzaifahshahid71-ops/Cyberpunk-Experimental-Port-iOS) | Compatibility experiments |
-| [PRAGMATA Investigation](https://github.com/huzaifahshahid71-ops/pragmata-ios-investigation) | Technical research |
-| [Nine Sols](https://github.com/huzaifahshahid71-ops/nine-sols-ios-port) | iOS port project |
-| [Silksong](https://github.com/huzaifahshahid71-ops/silksong-ios-port) | iOS port project |
-| [Stellar Blade](https://github.com/huzaifahshahid71-ops/stellar-blade-ios-port) | iOS port project |
-| [Schedule I](https://github.com/huzaifahshahid71-ops/schedule-1-iOS) | iOS port experiment |
-| [Terraria: Calamity](https://github.com/huzaifahshahid71-ops/terraria-calamity-ios) | Mod/port work |
-| [JSAB iOS Guide](https://github.com/huzaifahshahid71-ops/jsab-ios-guide) | Porting documentation |
+<details open>
+<summary><strong>Game porting & compatibility</strong></summary>
+
+| Project | Work |
+|:--|:--|
+| [PRAGMATA](https://github.com/huzaifahshahid71-ops/pragmata-ios-investigation) | Engine and compatibility investigation |
+| [Nine Sols](https://github.com/huzaifahshahid71-ops/nine-sols-ios-port) | iOS porting project |
+| [Silksong](https://github.com/huzaifahshahid71-ops/silksong-ios-port) | iOS porting project |
+| [Stellar Blade](https://github.com/huzaifahshahid71-ops/stellar-blade-ios-port) | Compatibility and porting research |
+| [GTA V](https://github.com/huzaifahshahid71-ops/gta5-ios-port) | iOS porting research |
+| [Cyberpunk](https://github.com/huzaifahshahid71-ops/Cyberpunk-Experimental-Port-iOS) | Experimental compatibility work |
+| [Terraria: Calamity](https://github.com/huzaifahshahid71-ops/terraria-calamity-ios) | Mod and porting work |
+
+</details>
+
+<details>
+<summary><strong>Tools, documentation & other builds</strong></summary>
+
+| Project | Work |
+|:--|:--|
 | [iBuilder](https://github.com/huzaifahshahid71-ops/ibuilder) | Build tooling |
-| [AirCard iOS](https://github.com/huzaifahshahid71-ops/aircard-ios) | iOS development |
+| [JSAB iOS Guide](https://github.com/huzaifahshahid71-ops/jsab-ios-guide) | Porting documentation |
+| [AirCard iOS](https://github.com/huzaifahshahid71-ops/aircard-ios) | iOS application project |
+| [VPort](https://github.com/huzaifahshahid71-ops/vport) | Porting experiments |
 
-## TOOLKIT
+</details>
+
+## 04 / THE TOOLBOX
+
+I move between high-level application work and lower-level investigation. The stack changes with the problem.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=swift,python,cpp,c,cs,js,ts,html,css,git,github,linux,unity,vscode&perline=7" alt="Technology icons" />
+<img src="https://skillicons.dev/icons?i=swift,python,cpp,c,cs,js,ts,html,css,git,github,linux,unity,vscode&perline=7" alt="Technologies and tools" />
 
 </div>
 
-I enjoy moving between application development, lower-level debugging, build systems, game engines, and platform-specific research. The right tool depends on the problem.
+**Areas I spend time in**
 
-## GITHUB / TELEMETRY
+- **Apple platforms** — iOS application development, app packaging, signing, runtime behaviour.
+- **Game technology** — engines, assets, rendering, input, compatibility, performance.
+- **Build engineering** — automation, reproducible workflows, toolchains, packaging.
+- **Systems exploration** — debugging, reverse engineering, platform boundaries.
+
+## 05 / THE COMMUNITY
+
+Open source is better when the work is shared.
+
+I run an iOS porting community with **1,500+ members** and a network of builders exploring ports, tooling, and platform experiments. Projects are tested, discussed, documented, and improved with people from across the community.
+
+If you're working on something ambitious, I'd rather hear about the implementation than the pitch.
+
+## 06 / FIND ME
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=huzaifahshahid71-ops&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58D6FF&icon_color=58D6FF&text_color=C9D1D9" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=huzaifahshahid71-ops&layout=compact&hide_border=true&bg_color=0D1117&title_color=58D6FF&text_color=C9D1D9" alt="Most used languages" />
+**Have a technically unreasonable idea? Good.**
 
-<img src="https://streak-stats.demolab.com?user=huzaifahshahid71-ops&hide_border=true&background=0D1117&ring=58D6FF&fire=58D6FF&currStreakLabel=58D6FF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak" width="70%" />
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit%20my%20work-14283A?style=for-the-badge&logo=vercel&logoColor=white)](https://huzaifahshahid.vercel.app)
+[![GitHub](https://img.shields.io/badge/GITHUB-Explore%20the%20repos-14283A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/huzaifahshahid71-ops)
 
-</div>
+<sub>INDEPENDENTLY BUILT · OPEN-SOURCE MINDED · ALWAYS EXPERIMENTING</sub>
 
----
-
-<div align="center">
-
-**OPEN SOURCE. BIG EXPERIMENTS. QUESTIONABLE LIMITS.**
-
-If you're building something interesting around iOS, game technology, or developer tools, let's connect.
-
-[Portfolio](https://huzaifahshahid.vercel.app) · [GitHub](https://github.com/huzaifahshahid71-ops)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:00D4FF,100:070B16" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=5&color=0:173B52,100:4DD9E8" width="100%" alt="" />
 
 </div>
