@@ -50,7 +50,7 @@ The projects that best represent what I build.
 
 A launcher and tooling environment for sideloaded apps, with multiple interfaces, JIT workflows, controller support, and experiments that push beyond the usual iOS app experience.
 
-<sub>APP ECOSYSTEM · JIT · SIDeloading · TOOLING</sub>
+<sub>APP ECOSYSTEM · JIT · SIDELOADING · TOOLING</sub>
 
 </td>
 <td width="50%" valign="top">
